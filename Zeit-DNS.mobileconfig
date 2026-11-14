@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>DNSSettings</key>
+			<dict>
+				<key>DNSProtocol</key>
+				<string>HTTPS</string>
+				<key>ServerAddresses</key>
+				<array>
+					<string>94.140.14.15</string>
+					<string>94.140.15.16</string>
+				</array>
+				<key>ServerURL</key>
+				<string>https://family.adguard-dns.com/dns-query</string>
+			</dict>
+			<key>PayloadDescription</key>
+			<string>Leitet Namensauflösungen über einen Familienfilter. Wirkt geräteweit, auch in Apps.</string>
+			<key>PayloadDisplayName</key>
+			<string>Gefilterter DNS (18+ und sichere Suche)</string>
+			<key>PayloadIdentifier</key>
+			<string>de.chrismohn.zeit.dns.only</string>
+			<key>PayloadType</key>
+			<string>com.apple.dnsSettings.managed</string>
+			<key>PayloadUUID</key>
+			<string>825A7D0C-6C2A-48BF-BFF4-5CA49622BB51</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Sperrt 18+ Seiten und erzwingt die sichere Suche in Google, Bing und YouTube. Wirkt geräteweit.</string>
+	<key>PayloadDisplayName</key>
+	<string>Zeit – 18+ Sperre (DNS)</string>
+	<key>PayloadIdentifier</key>
+	<string>de.chrismohn.zeit.dns</string>
+	<key>PayloadOrganization</key>
+	<string>Zeit</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>E34379DD-B2BD-430D-8383-39810B3E12CB</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
